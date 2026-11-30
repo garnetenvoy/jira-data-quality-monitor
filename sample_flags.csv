@@ -1,0 +1,82 @@
+Issue key,Summary,Section,Check,Confidence,Detail,Assignee,Due date,Creator,Automation Rule
+DATA-252,Merge duplicate accounts for trial users,Ghost issues,ghost_approaching,high,Due in 3 days and Description is missing,Morgan Lee,2026-11-27,Sam Rivera,
+DATA-253,Document lifecycle stage definitions for webinar registrants,Ghost issues,ghost_approaching,high,Due in 2 days and Description is missing,Taylor Brooks,2026-11-26,Casey Nguyen,
+DATA-254,Map new industry picklist values for North America,Ghost issues,ghost_approaching,high,Due in 1 day and Description is missing,Casey Nguyen,2026-11-25,Casey Nguyen,
+DATA-255,Merge duplicate accounts for partners,Ghost issues,ghost_approaching,high,Due in 5 days and Description is missing,Taylor Brooks,2026-11-29,Jordan Patel,
+DATA-256,Map new industry picklist values for LATAM,Ghost issues,ghost_approaching,high,Due in 3 days and Description is missing,Casey Nguyen,2026-11-27,Morgan Lee,
+MKT-264,Audit unsubscribe compliance for website refresh,Ghost issues,ghost_approaching,high,Due in 3 days and Description is missing,Taylor Brooks,2026-11-27,Morgan Lee,
+WEB-256,Update cookie consent banner for partners,Ghost issues,ghost_approaching,high,Due in 1 day and Description is missing,Taylor Brooks,2026-11-25,Casey Nguyen,
+DATA-249,Merge duplicate accounts for Q1 launch,Ghost issues,ghost_overdue,high,Overdue by 7 days and Description is missing,Taylor Brooks,2026-11-17,Jordan Patel,
+DATA-250,Review enrichment match rate for customers,Ghost issues,ghost_overdue,high,Overdue by 19 days and Description is missing,Morgan Lee,2026-11-05,Avery Chen,
+DATA-251,Document lifecycle stage definitions for partners,Ghost issues,ghost_overdue,high,Overdue by 18 days and Description is missing,Morgan Lee,2026-11-06,Avery Chen,
+MKT-259,Migrate legacy email templates for trial users,Ghost issues,ghost_overdue,high,Overdue by 4 days and Description is missing,Morgan Lee,2026-11-20,Avery Chen,
+MKT-260,Build nurture stream for website refresh,Ghost issues,ghost_overdue,high,Overdue by 18 days and Description is missing,Sam Rivera,2026-11-06,Avery Chen,
+MKT-261,Refresh preference center for trial users,Ghost issues,ghost_overdue,high,Overdue by 21 days and Description is missing,Avery Chen,2026-11-03,Morgan Lee,
+MKT-262,Set up subject line A/B test for enterprise accounts,Ghost issues,ghost_overdue,high,Overdue by 12 days and Description is missing,Sam Rivera,2026-11-12,Morgan Lee,
+MKT-263,Migrate legacy email templates for SMB,Ghost issues,ghost_overdue,high,Overdue by 18 days and Description is missing,Sam Rivera,2026-11-06,Morgan Lee,
+WEB-255,Build trade show landing page for trial users,Ghost issues,ghost_overdue,high,Overdue by 19 days and Description is missing,Sam Rivera,2026-11-05,Taylor Brooks,
+MKT-265,Audit unsubscribe compliance for enterprise accounts,Required fields,missing_description,medium,Description is missing (due in 29 days),Sam Rivera,2026-12-23,Avery Chen,
+WEB-257,Add progressive profiling to forms for LATAM,Required fields,missing_description,medium,Description is missing (due in 12 days),Sam Rivera,2026-12-06,Jordan Patel,
+WEB-258,Build trade show landing page for LATAM,Required fields,missing_description,medium,Description is missing (no due date set),Morgan Lee,,Casey Nguyen,
+WEB-259,Add progressive profiling to forms for website refresh,Required fields,missing_description,medium,Description is missing (due in 25 days),Taylor Brooks,2026-12-19,Jordan Patel,
+DATA-292,Backfill missing country codes for partners,Required fields,missing_required_fields,medium,Missing Assignee,,,Taylor Brooks,
+DATA-293,Fix lead routing rules for webinar registrants,Required fields,missing_required_fields,medium,Missing Component,Taylor Brooks,,Sam Rivera,
+MKT-279,Build nurture stream for LATAM,Required fields,missing_required_fields,medium,"Missing Assignee, Component",,,Morgan Lee,
+MKT-280,Audit unsubscribe compliance for SMB,Required fields,missing_required_fields,medium,Missing Assignee,,,Morgan Lee,
+WEB-274,Build trade show landing page for SMB,Required fields,missing_required_fields,medium,"Missing Assignee, Component",,,Sam Rivera,
+WEB-275,Add UTM capture to demo form for LATAM,Required fields,missing_required_fields,medium,Missing Component,Jordan Patel,,Casey Nguyen,
+DATA-260,Review enrichment match rate for the sales team,Duplicates,possible_duplicate,medium,"Looks like a duplicate of DATA-259 (""Review enrichment match rate for sales team"")",Sam Rivera,,Casey Nguyen,
+DATA-261,document lifecycle stage definitions for emea,Duplicates,possible_duplicate,medium,"Looks like a duplicate of DATA-202 (""Document lifecycle stage definitions for EMEA"")",Morgan Lee,,Taylor Brooks,
+MKT-268,set up subject line a/b test for emea,Duplicates,possible_duplicate,medium,"Looks like a duplicate of MKT-162 (""Set up subject line A/B test for EMEA"")",Casey Nguyen,,Casey Nguyen,
+MKT-269,Segment re-engagement audience for sales team.,Duplicates,possible_duplicate,medium,"Looks like a duplicate of MKT-115 (""Segment re-engagement audience for sales team"")",Casey Nguyen,,Morgan Lee,
+WEB-261,Update cookie conent banner for North America,Duplicates,possible_duplicate,medium,"Looks like a duplicate of WEB-135 (""Update cookie consent banner for North America"")",Avery Chen,,Taylor Brooks,
+DATA-285,Dedupe review: Campaign Members,Automation debris,closed_no_work,high,"Closed 4 min after creation, no time logged or comments",Casey Nguyen,,Automation for Jira,Monthly dedupe review
+DATA-286,CRM sync error: Opportunities batch 2359 failed,Automation debris,closed_no_work,high,"Closed 22 min after creation, no time logged or comments",Avery Chen,,Automation for Jira,Open ticket on sync error
+MKT-276,QA review: Product Launch Nurture,Automation debris,closed_no_work,high,"Closed 7 min after creation, no time logged or comments",Casey Nguyen,,Automation for Jira,Create QA task on new campaign
+MKT-277,QA review: Product Launch Nurture,Automation debris,closed_no_work,high,"Closed 20 min after creation, no time logged or comments",Sam Rivera,,Automation for Jira,Create QA task on new campaign
+WEB-268,Test form submission: Ebook Download,Automation debris,closed_no_work,high,"Closed 29 min after creation, no time logged or comments",Taylor Brooks,,Automation for Jira,Create form test on page request
+WEB-269,Test form submission: Ebook Download,Automation debris,closed_no_work,high,"Closed 26 min after creation, no time logged or comments",Sam Rivera,,Automation for Jira,Create form test on page request
+DATA-269,CRM sync error: Accounts batch 1330 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-268, created 1 min later",Taylor Brooks,,Automation for Jira,Open ticket on sync error
+DATA-270,CRM sync error: Accounts batch 4220 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-268, created 1 min later",Casey Nguyen,,Automation for Jira,Open ticket on sync error
+DATA-271,CRM sync error: Accounts batch 2519 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-268, created 2 min later",Avery Chen,,Automation for Jira,Open ticket on sync error
+DATA-272,CRM sync error: Accounts batch 6081 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-268, created 3 min later",Taylor Brooks,,Automation for Jira,Open ticket on sync error
+DATA-273,CRM sync error: Accounts batch 7088 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-268, created 3 min later",Morgan Lee,,Automation for Jira,Open ticket on sync error
+DATA-275,CRM sync error: Opportunities batch 6054 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-274, created 1 min later",Morgan Lee,,Automation for Jira,Open ticket on sync error
+DATA-276,CRM sync error: Opportunities batch 8327 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-274, created 1 min later",Taylor Brooks,,Automation for Jira,Open ticket on sync error
+DATA-277,CRM sync error: Opportunities batch 7850 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-274, created 2 min later",Casey Nguyen,,Automation for Jira,Open ticket on sync error
+DATA-278,CRM sync error: Opportunities batch 9310 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-274, created 3 min later",Morgan Lee,,Automation for Jira,Open ticket on sync error
+DATA-280,CRM sync error: Accounts batch 9185 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-279, created 1 min later",Morgan Lee,,Automation for Jira,Open ticket on sync error
+DATA-281,CRM sync error: Accounts batch 1879 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-279, created 2 min later",Jordan Patel,,Automation for Jira,Open ticket on sync error
+DATA-282,CRM sync error: Accounts batch 5882 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-279, created 3 min later",Avery Chen,,Automation for Jira,Open ticket on sync error
+DATA-283,CRM sync error: Accounts batch 9165 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-279, created 3 min later",Sam Rivera,,Automation for Jira,Open ticket on sync error
+DATA-284,CRM sync error: Accounts batch 9806 failed,Automation debris,duplicate_burst,high,"Duplicate of DATA-279, created 4 min later",Taylor Brooks,,Automation for Jira,Open ticket on sync error
+DATA-262,Dedupe review: Accounts,Automation debris,untouched_automation,high,No activity in 82 days,Jordan Patel,,Automation for Jira,Monthly dedupe review
+DATA-263,CRM sync error: Contacts batch 7221 failed,Automation debris,untouched_automation,high,No activity in 55 days,Jordan Patel,,Automation for Jira,Open ticket on sync error
+DATA-264,CRM sync error: Leads batch 4551 failed,Automation debris,untouched_automation,high,No activity in 32 days,Jordan Patel,,Automation for Jira,Open ticket on sync error
+DATA-265,Dedupe review: Accounts,Automation debris,untouched_automation,high,No activity in 73 days,Jordan Patel,,Automation for Jira,Monthly dedupe review
+DATA-266,CRM sync error: Leads batch 8883 failed,Automation debris,untouched_automation,high,No activity in 43 days,Taylor Brooks,,Automation for Jira,Open ticket on sync error
+DATA-267,CRM sync error: Opportunities batch 9437 failed,Automation debris,untouched_automation,high,No activity in 39 days,Jordan Patel,,Automation for Jira,Open ticket on sync error
+MKT-270,List hygiene check: EMEA Prospects,Automation debris,untouched_automation,high,No activity in 86 days,Jordan Patel,,Automation for Jira,Weekly list hygiene reminder
+MKT-271,List hygiene check: Event Attendees,Automation debris,untouched_automation,high,No activity in 38 days,Jordan Patel,,Automation for Jira,Weekly list hygiene reminder
+MKT-272,QA review: Partner Co-marketing,Automation debris,untouched_automation,high,No activity in 39 days,Avery Chen,,Automation for Jira,Create QA task on new campaign
+MKT-273,QA review: Spring Webinar,Automation debris,untouched_automation,high,No activity in 64 days,Jordan Patel,,Automation for Jira,Create QA task on new campaign
+MKT-274,QA review: Customer Newsletter,Automation debris,untouched_automation,high,No activity in 38 days,Casey Nguyen,,Automation for Jira,Create QA task on new campaign
+MKT-275,QA review: Customer Newsletter,Automation debris,untouched_automation,high,No activity in 44 days,Taylor Brooks,,Automation for Jira,Create QA task on new campaign
+WEB-262,Test form submission: Pricing,Automation debris,untouched_automation,high,No activity in 86 days,Morgan Lee,,Automation for Jira,Create form test on page request
+WEB-263,Test form submission: Ebook Download,Automation debris,untouched_automation,high,No activity in 45 days,Jordan Patel,,Automation for Jira,Create form test on page request
+WEB-264,Test form submission: Contact Sales,Automation debris,untouched_automation,high,No activity in 61 days,Jordan Patel,,Automation for Jira,Create form test on page request
+WEB-265,Test form submission: Ebook Download,Automation debris,untouched_automation,high,No activity in 80 days,Sam Rivera,,Automation for Jira,Create form test on page request
+WEB-266,Test form submission: Pricing,Automation debris,untouched_automation,high,No activity in 36 days,Sam Rivera,,Automation for Jira,Create form test on page request
+WEB-267,Test form submission: Pricing,Automation debris,untouched_automation,high,No activity in 68 days,Avery Chen,,Automation for Jira,Create form test on page request
+DATA-287,Follow-up: review enrichment match rate,Other anomalies,orphaned_subtask,medium,"Parent DATA-9000 not in this export (deleted, moved, or outside your filter)",Casey Nguyen,,Casey Nguyen,
+DATA-289,Follow-up: backfill missing country codes,Other anomalies,orphaned_subtask,high,"Parent DATA-288 is closed, sub-task still To Do",Sam Rivera,,Casey Nguyen,
+DATA-291,Follow-up: document lifecycle stage definitions,Other anomalies,orphaned_subtask,high,"Parent DATA-290 is closed, sub-task still To Do",Casey Nguyen,,Morgan Lee,
+MKT-278,Follow-up: audit unsubscribe compliance,Other anomalies,orphaned_subtask,medium,"Parent MKT-9003 not in this export (deleted, moved, or outside your filter)",Casey Nguyen,,Casey Nguyen,
+WEB-270,Follow-up: speed up resources page,Other anomalies,orphaned_subtask,medium,"Parent WEB-9001 not in this export (deleted, moved, or outside your filter)",Morgan Lee,,Morgan Lee,
+WEB-271,Follow-up: update cookie consent banner,Other anomalies,orphaned_subtask,medium,"Parent WEB-9002 not in this export (deleted, moved, or outside your filter)",Jordan Patel,,Sam Rivera,
+WEB-273,Follow-up: build trade show landing page,Other anomalies,orphaned_subtask,high,"Parent WEB-272 is closed, sub-task still To Do",Sam Rivera,,Avery Chen,
+DATA-294,Map new industry picklist values for partners,Other anomalies,stale_in_progress,medium,No update in 36 days,Jordan Patel,,Jordan Patel,
+MKT-281,Update lead scoring weights for SMB,Other anomalies,stale_in_progress,medium,No update in 41 days,Avery Chen,,Casey Nguyen,
+MKT-282,Audit unsubscribe compliance for Q1 launch,Other anomalies,stale_in_progress,medium,No update in 34 days,Sam Rivera,,Jordan Patel,
+MKT-283,Migrate legacy email templates for partners,Other anomalies,stale_in_progress,medium,No update in 35 days,Avery Chen,,Casey Nguyen,
+WEB-276,Fix broken links on pricing page for sales team,Other anomalies,stale_in_progress,medium,No update in 36 days,Casey Nguyen,,Casey Nguyen,

@@ -1,0 +1,35 @@
+# Jira Data Quality Monitor settings.
+# Tune these to match how your team works. Every value has a default.
+
+[automation]
+# Display names of the accounts your automation rules run as.
+# Issues these accounts create are checked for automation debris.
+users = ["Automation for Jira", "Jira Automation"]
+
+[thresholds]
+# Ghost issue rule: open, no description, AND due in fewer than this many calendar days (or already due/overdue).
+ghost_due_within_days = 7
+# Automation-created issue with zero activity after this many days = debris.
+untouched_days = 14
+# Edits within this many minutes of creation (e.g. the rule setting fields) don't count as activity.
+edit_grace_minutes = 60
+# Same rule + same summary pattern within this window = duplicate burst.
+burst_window_minutes = 10
+# Automation-created issue closed this fast, with no time logged and no comments = never needed.
+closed_fast_hours = 24
+# In Progress with no update for this many days = stale.
+stale_in_progress_days = 30
+# Possible duplicates = same summary words, or one word off by a typo this similar (0 to 1).
+typo_similarity = 0.85
+
+[required_fields]
+# Open issues of these types must have these fields filled in.
+# Column names match your CSV export ("Component" also matches "Component/s").
+# Description is handled by the ghost issue rule, so it isn't listed here.
+Task = ["Assignee", "Component"]
+Story = ["Assignee", "Component"]
+Bug = ["Assignee", "Component"]
+
+[report]
+# Rows shown per section in the digest. Everything goes to flags.csv.
+max_rows_per_section = 25
